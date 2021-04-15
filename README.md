@@ -3,7 +3,7 @@
 I'm focusing on Machine Learning, data analysis, and Python.
 
 ## 🛠️ Tech Stack
-- **Core Tools:** Python, SQL.
+- **Core Tools:** Python, SQL, Scikit-learn, CatBoost.
 
 ## 💼 Work Experience
 - **Data Science Intern** @ MegaFon (Jan 2021 – Present)
