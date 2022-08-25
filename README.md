@@ -1,12 +1,13 @@
 # 🌱 About Me
 
-I'm focusing on Machine Learning, data analysis, and Python.
+I'm an ML Engineer specializing in Machine Learning and Natural Language Processing (NLP).
 
 ## 🛠️ Tech Stack
-- **Core Tools:** Python, SQL, Scikit-learn, CatBoost, Airflow.
+- **Core Tools:** Python, SQL, Scikit-learn, CatBoost, Airflow, PyTorch.
 
 ## 💼 Work Experience
-- **Data Science Intern** @ MegaFon (Jan 2021 – Present) — Built tabular text feature pipelines in Airflow and developed fraud markers.
+- **ML Engineer (NLP/ML)** @ MegaFon (Aug 2022 – Present)
+- **Data Science Intern** @ MegaFon (Jan 2021 – Jul 2021) — Built tabular text feature pipelines in Airflow and developed fraud markers using CatBoost.
 
 ## 📫 Get in Touch
 - **Email:** kochetkov.ai24@mail.ru
