@@ -3,7 +3,7 @@
 I'm an ML Engineer specializing in Machine Learning and Natural Language Processing (NLP).
 
 ## 🛠️ Tech Stack
-- **Core Tools:** Python, SQL, Scikit-learn, CatBoost, Airflow, PyTorch.
+- **Core Tools:** Python, PyTorch, Hugging Face, ruBERT, Scikit-learn, CatBoost, Airflow.
 
 ## 💼 Work Experience
 - **ML Engineer (NLP/ML)** @ MegaFon (Aug 2022 – Present)
