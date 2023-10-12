@@ -3,7 +3,7 @@
 I'm an ML Engineer specializing in Machine Learning and Natural Language Processing (NLP).
 
 ## 🛠️ Tech Stack
-- **Core Tools:** Python, PyTorch, Hugging Face, ruBERT, FastAPI, Kafka, Scrapy, MLflow.
+- **Core Tools:** Python, PyTorch, Hugging Face, ruBERT, FastAPI, Kafka, Docker, Elasticsearch.
 
 ## 💼 Work Experience
 - **ML Engineer** @ EPAM Systems (Aug 2023 – Present)
